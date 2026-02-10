@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+slack_sdk
+openai
+python-dotenv
+gitpython
+requests
